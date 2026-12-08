@@ -6,7 +6,7 @@
 /*   By: yabuzano <yabuzano@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:18:22 by yabuzano          #+#    #+#             */
-/*   Updated: 2026/11/06 15:53:42 by yabuzano         ###   ########.fr       */
+/*   Updated: 2026/12/08 22:09:02 by yabuzano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,10 +17,14 @@ int	ft_putptr(void *ptr)
 	unsigned long	addr;
 	unsigned long	count;
 
+	if (!ptr)
+	{
+		ft_putstr_fd("(nil)", 1);
+		return (5);
+	}
 	addr = (unsigned long)ptr;
-	count = 0;
+	count = 2;
 	ft_putstr_fd("0x", 1);
-	count += 2;
 	count += ft_putnbr_base(addr, "0123456789abcdef");
 	return (count);
 }

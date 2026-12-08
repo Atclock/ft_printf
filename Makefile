@@ -6,7 +6,7 @@
 #    By: yabuzano <yabuzano@student.42amman.com>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/06 18:34:30 by yabuzano          #+#    #+#              #
-#    Updated: 2026/11/06 18:46:31 by yabuzano         ###   ########.fr        #
+#    Updated: 2026/12/08 22:03:07 by yabuzano         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -18,7 +18,8 @@ CFLAGS = -Wall -Wextra -Werror
 SRC =   ft_printf.c \
 	ft_format.c \
 	ft_putnbr_base.c \
-	ft_putptr.c
+	ft_putptr.c \
+	ft_putint.c
 
 OBJ = $(SRC:.c=.o)
 

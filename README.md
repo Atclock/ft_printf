@@ -56,11 +56,10 @@ Numbers are converted recursively using the required base, such as decimal or he
 
 ## Resources
 
-- 42 `ft_printf` subject
-- `man printf`
-- `man stdarg`
-- 42 Norm
+- [printf manual pages] (https://man7.org/linux/man-pages/man3/printf.3.html)
+- [printf in c | geeksforgeeks] (https://www.geeksforgeeks.org/c/printf-in-c/)
+- [Printf | stvgrcia] (https://github.com/stvngrcia/printf)
 
 ### AI Usage
 
-AI was used to explain variadic functions, review the implementation, debug linker and edge-case issues, and help prepare this README. All suggestions were reviewed and tested before use.
+AI was used to explain variadic functions, review the implementation, debug linker and edge-case issues.

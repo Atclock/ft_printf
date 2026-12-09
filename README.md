@@ -56,9 +56,9 @@ Numbers are converted recursively using the required base, such as decimal or he
 
 ## Resources
 
-- [printf manual pages] (https://man7.org/linux/man-pages/man3/printf.3.html)
-- [printf in c | geeksforgeeks] (https://www.geeksforgeeks.org/c/printf-in-c/)
-- [Printf | stvgrcia] (https://github.com/stvngrcia/printf)
+- [printf manual pages](https://man7.org/linux/man-pages/man3/printf.3.html)
+- [printf in c | geeksforgeeks](https://www.geeksforgeeks.org/c/printf-in-c/)
+- [Printf | stvgrcia](https://github.com/stvngrcia/printf)
 
 ### AI Usage
 

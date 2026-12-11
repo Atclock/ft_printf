@@ -6,7 +6,7 @@
 /*   By: yabuzano <yabuzano@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:09:47 by yabuzano          #+#    #+#             */
-/*   Updated: 2026/11/06 15:51:34 by yabuzano         ###   ########.fr       */
+/*   Updated: 2026/12/11 22:42:45 by yabuzano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_printf(const char *format, ...)
 {
-	unsigned long	count;
-	unsigned long	i;
-	va_list			args;
+	int		count;
+	size_t	i;
+	va_list	args;
 
 	i = 0;
 	count = 0;

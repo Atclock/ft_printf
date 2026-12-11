@@ -6,7 +6,7 @@
 /*   By: yabuzano <yabuzano@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:18:22 by yabuzano          #+#    #+#             */
-/*   Updated: 2026/12/08 22:09:02 by yabuzano         ###   ########.fr       */
+/*   Updated: 2026/12/11 22:40:03 by yabuzano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int	ft_putptr(void *ptr)
 {
 	unsigned long	addr;
-	unsigned long	count;
+	int				count;
 
 	if (!ptr)
 	{
